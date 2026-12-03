@@ -1,9 +1,12 @@
 # Voicebox OpenAI Adapter
 
+> [!WARNING]
+> **Retired and unsupported.** This adapter no longer receives releases or security updates. Existing images are retained for existing installs, not recommended for new deployments. If a client uses this adapter’s OpenAI-compatible TTS endpoint, verify a compatible replacement before switching or retiring the endpoint.
+
 A small, production-oriented HTTP adapter that presents an
 [OpenAI-compatible text-to-speech API](https://platform.openai.com/docs/api-reference/audio/createSpeech)
 and translates requests to [Voicebox](https://github.com/jamiepine/voicebox).
-Open WebUI is the first supported client, but the API is client-neutral.
+Open WebUI was the first target client, but the API is client-neutral.
 
 The adapter authenticates clients, maps OpenAI model and voice conventions to Voicebox, waits for
 asynchronous completion through a bounded status SSE stream, downloads the completed generation,
